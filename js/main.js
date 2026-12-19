@@ -87,7 +87,7 @@
 
 
   /* Theme switcher: re-colours the site and swaps the app screenshots.
-     Screens are looked up at images/screens/<theme>-<home|result|settings>.png
+     Screens are looked up at images/screens/<theme>-<home|result|settings>-<en|ja>.png
      (portrait, about 9:19). Until a file exists the placeholder stays. */
   var THEMES = {
     sakura: { color: '#ffe1ea', en: 'Sakura', ja: '桜' },
@@ -113,7 +113,7 @@
       var t = THEMES[theme];
       var alt = ja ? SHOTS[key].ja + '（' + t.ja + 'テーマ）' : SHOTS[key].en + ', ' + t.en + ' theme';
       img.alt = alt;
-      var src = 'images/screens/' + theme + '-' + key + '.png';
+      var src = 'images/screens/' + theme + '-' + key + '-' + (ja ? 'ja' : 'en') + '.png';
       if (img.getAttribute('data-src') === src) return;
       img.setAttribute('data-src', src);
       var probe = new Image();

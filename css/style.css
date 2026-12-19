@@ -240,6 +240,8 @@ section[id]{scroll-margin-top:84px}
 /* footer */
 .foot-p{color:var(--muted);margin-top:14px;max-width:24em}
 .foot-p.fsm{font-size:.88rem;margin-top:0}
+.foot-p + .foot-p{margin-top:10px}
+.foot-p .social{text-decoration:underline;text-underline-offset:3px}
 
 .nav .wrap>*,.nav ul a,.lang button,.wm{white-space:nowrap}
 .hero h1,h2{text-wrap:balance}
